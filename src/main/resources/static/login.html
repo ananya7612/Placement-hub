@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlaceHub | Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="app-bg">
+
+  <!-- Background Orbs -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <!-- NAV -->
+  <nav class="nav" style="border: none; background: transparent;">
+    <a href="index.html" class="brand">Place<span>Hub</span></a>
+  </nav>
+
+  <!-- CENTER -->
+  <div class="center">
+    <div class="glass-card login-card" style="animation: fadeIn 0.6s ease;">
+
+      <h2>Welcome Back</h2>
+      <p class="sub">Sign in to manage your placements</p>
+
+      <!-- ROLE -->
+      <label>Select Role</label>
+      <select id="role">
+        <option value="STUDENT">Student Candidate</option>
+        <option value="RECRUITER">Corporate Recruiter</option>
+        <option value="ADMIN">Placement Officer</option>
+      </select>
+
+      <!-- USERNAME -->
+      <label>Username</label>
+      <input id="username" placeholder="john.doe@example.com">
+
+      <!-- PASSWORD -->
+      <label>Password</label>
+      <input id="password" type="password" placeholder="••••••••">
+
+      <!-- ERROR -->
+      <small id="loginError" class="error"></small>
+
+      <!-- BUTTON -->
+      <button onclick="login()">Access Platform</button>
+
+      <!-- FOOT -->
+      <p class="bottom-text">
+        Institution not registered? 
+        <span onclick="window.location.href='index.html#features'">Learn more</span>
+      </p>
+
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
