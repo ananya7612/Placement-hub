@@ -1,7 +1,4 @@
-# Smart Placement Drive & Recruitment Management System
-
-**Organization:** Government of Andhra Pradesh  
-**Theme:** Smart Education  
+# Smart Placement Drive & Recruitment Management System 
 
 ## 📖 Project Overview
 Educational institutions frequently orchestrate campus placements relying on manual coordination—utilizing emails, spreadsheets, and physical notice boards. This fragmented approach invariably leads to scheduling conflicts, missed corporate deadlines, and unequal opportunities for students. Students lack a centralized platform for job notifications, application tracking, and eligibility filtering, while placement officers are burdened with manual resume shortlisting and feedback aggregation. Crucial features like virtual drives, skill-gap analysis, and alumni-recruiter linkages are noticeably absent. 
